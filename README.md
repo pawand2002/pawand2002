@@ -61,17 +61,9 @@ Currently leading data and cloud transformation initiatives at **Diggibyte Techn
 
 ✅ Google Cloud Professional Data Engineer
 
-✅ Microsoft Fabric DP-700 (In Progress)
-
 ✅ Claude 101
 
 ✅ Claude Code in Action
-
-✅ AI Fluency: Framework & Foundations
-
-✅ Introduction to Agent Skills
-
-✅ Introduction to Subagents
 
 ---
 
