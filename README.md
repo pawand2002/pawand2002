@@ -9,8 +9,10 @@
 ## 🚀 About Me  
 - **Cloud Data Architect** | Databricks Lakehouse Architectures  
 - 15+ years in **Data Engineering & Architecture**  
-- Experience across **NCR Atleos · Cognizant · Wipro ·**  
-- 📍 Based in Doha, Qatar | Open to relocation (· UAE · India · Europe · UK)  
+- Experience across **NCR Atleos · Cognizant · Wipro ·**
+- Google Cloud Professional Certified Data Engineer
+- Databricks Certified Data Engineer Professional
+- 📍 Based in Mumbai, India  
 
 ---
 
@@ -23,7 +25,7 @@
 ---
 
 ## 📈 Current Focus  
-- Preparing for **Databricks Certified Professional Data Engineer** exam  
+- Learning the strategies to design the end to end solution using Databricks and AI
 - Designing **migration strategies** (Lift‑and‑Shift → Re‑engineer → Redesign)  
 - Leading **cluster optimization** and **mixed workload management**  
 - Building **consulting presence** for Principal Consultant/Architect roles  
